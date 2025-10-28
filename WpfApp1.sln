@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36221.1 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WpfApp1", "WpfApp1\WpfApp1.csproj", "{B609C910-7105-4415-A9C5-63754CF99CA0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UnitTestCylinder", "UnitTestCylinder\UnitTestCylinder.csproj", "{9E77F030-9340-40A8-BA7D-B1C41A5276E4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B609C910-7105-4415-A9C5-63754CF99CA0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B609C910-7105-4415-A9C5-63754CF99CA0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B609C910-7105-4415-A9C5-63754CF99CA0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B609C910-7105-4415-A9C5-63754CF99CA0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9E77F030-9340-40A8-BA7D-B1C41A5276E4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9E77F030-9340-40A8-BA7D-B1C41A5276E4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9E77F030-9340-40A8-BA7D-B1C41A5276E4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9E77F030-9340-40A8-BA7D-B1C41A5276E4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A0C92BB1-2289-46E3-BC5B-B45DDC48CFF9}
+	EndGlobalSection
+EndGlobal
